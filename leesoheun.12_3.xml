@@ -1101,6 +1101,628 @@
 	}
 }]]>
         </rdf:Description>
+      
+        <rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/">
+          <![CDATA[{
+	"@context": {
+		"dcterms:created": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:created"
+		},
+		"dcterms:issued": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:issued"
+		},
+		"oa:motivatedBy": {
+			"@type": "oa:Motivation"
+		},
+		"@language": "en",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"as": "http://www.w3.org/ns/activitystreams#",
+		"cwrc": "http://sparql.cwrc.ca/ontologies/cwrc#",
+		"dc": "http://purl.org/dc/elements/1.1/",
+		"dcterms": "http://purl.org/dc/terms/",
+		"foaf": "http://xmlns.com/foaf/0.1/",
+		"geo": "http://www.geonames.org/ontology#",
+		"oa": "http://www.w3.org/ns/oa#",
+		"schema": "http://schema.org/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"fabio": "https://purl.org/spar/fabio#",
+		"bf": "http://www.openlinksw.com/schemas/bif#",
+		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
+		"org": "http://www.w3.org/ns/org#"
+	},
+	"id": "undefined?link_annotation_20261206212028287",
+	"type": "oa:Annotation",
+	"dcterms:created": "2026-12-06T12:20:28.287Z",
+	"dcterms:modified": "2026-12-06T12:20:28.287Z",
+	"dcterms:creator": {
+		"@id": "https://github.com/leesoheun2-creator",
+		"@type": [
+			"cwrc:NaturalPerson",
+			"schema:Person"
+		],
+		"cwrc:hasName": "이 소흔"
+	},
+	"oa:motivatedBy": "oa:linking",
+	"oa:hasTarget": {
+		"@id": "undefined?link_annotation_20261206212028287#Target",
+		"@type": "oa:SpecificResource",
+		"oa:hasSource": {
+			"@type": "dctypes:Text",
+			"dc:format": "text/xml"
+		},
+		"oa:renderedVia": {
+			"@id": "https://leaf-writer.leaf-vre.org",
+			"@type": "as:Application",
+			"rdfs:label": "LEAF-Writer",
+			"schema:softwareVersion": "4.3.2"
+		},
+		"oa:hasSelector": {
+			"@id": "undefined?link_annotation_20261206212028287#Selector",
+			"@type": "oa:XPathSelector",
+			"rdf:value": "TEI/text/body/div/p[8]/rs/ref"
+		}
+	},
+	"oa:hasBody": {
+		"@id": "https://ko.wikipedia.org/wiki/중매",
+		"@type": "cnt:ContentAsText"
+	},
+	"as:generator": {
+		"@id": "https://leaf-writer.leaf-vre.org",
+		"@type": "as:Application",
+		"rdfs:label": "LEAF-Writer",
+		"schema:url": "https://leaf-writer.lincsproject.ca/",
+		"schema:softwareVersion": "4.3.2"
+	}
+}]]>
+        </rdf:Description>
+      
+        <rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/">
+          <![CDATA[{
+	"@context": {
+		"dcterms:created": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:created"
+		},
+		"dcterms:issued": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:issued"
+		},
+		"oa:motivatedBy": {
+			"@type": "oa:Motivation"
+		},
+		"@language": "en",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"as": "http://www.w3.org/ns/activitystreams#",
+		"cwrc": "http://sparql.cwrc.ca/ontologies/cwrc#",
+		"dc": "http://purl.org/dc/elements/1.1/",
+		"dcterms": "http://purl.org/dc/terms/",
+		"foaf": "http://xmlns.com/foaf/0.1/",
+		"geo": "http://www.geonames.org/ontology#",
+		"oa": "http://www.w3.org/ns/oa#",
+		"schema": "http://schema.org/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"fabio": "https://purl.org/spar/fabio#",
+		"bf": "http://www.openlinksw.com/schemas/bif#",
+		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
+		"org": "http://www.w3.org/ns/org#"
+	},
+	"id": "undefined?note_annotation_20261206212155644",
+	"type": "oa:Annotation",
+	"dcterms:created": "2026-12-06T12:21:55.644Z",
+	"dcterms:modified": "2026-12-06T12:21:55.644Z",
+	"dcterms:creator": {
+		"@id": "https://github.com/leesoheun2-creator",
+		"@type": [
+			"cwrc:NaturalPerson",
+			"schema:Person"
+		],
+		"cwrc:hasName": "이 소흔"
+	},
+	"oa:motivatedBy": "oa:describing",
+	"oa:hasTarget": {
+		"@id": "undefined?note_annotation_20261206212155644#Target",
+		"@type": "oa:SpecificResource",
+		"oa:hasSource": {
+			"@type": "dctypes:Text",
+			"dc:format": "text/xml"
+		},
+		"oa:renderedVia": {
+			"@id": "https://leaf-writer.leaf-vre.org",
+			"@type": "as:Application",
+			"rdfs:label": "LEAF-Writer",
+			"schema:softwareVersion": "4.3.2"
+		},
+		"oa:hasSelector": {
+			"@id": "undefined?note_annotation_20261206212155644#Selector",
+			"@type": "oa:XPathSelector",
+			"rdf:value": "TEI/text/body/div/p[11]/note"
+		}
+	},
+	"oa:hasBody": {
+		"@type": "cwrc:NoteScholarly",
+		"dc:format": "text/plain",
+		"rdf:value": "조선 시대에는 중매 시 개인과 개인 사이의 관계 뿐 아니라 집안과 집안의 수준을 가늠해 보는 것이 흔했음. 중매쟁이의 행동도 훈이네 집의 경제적 수준을 파악하기 위함으로 추정됨."
+	},
+	"as:generator": {
+		"@id": "https://leaf-writer.leaf-vre.org",
+		"@type": "as:Application",
+		"rdfs:label": "LEAF-Writer",
+		"schema:url": "https://leaf-writer.lincsproject.ca/",
+		"schema:softwareVersion": "4.3.2"
+	}
+}]]>
+        </rdf:Description>
+      
+        <rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/">
+          <![CDATA[{
+	"@context": {
+		"dcterms:created": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:created"
+		},
+		"dcterms:issued": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:issued"
+		},
+		"oa:motivatedBy": {
+			"@type": "oa:Motivation"
+		},
+		"@language": "en",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"as": "http://www.w3.org/ns/activitystreams#",
+		"cwrc": "http://sparql.cwrc.ca/ontologies/cwrc#",
+		"dc": "http://purl.org/dc/elements/1.1/",
+		"dcterms": "http://purl.org/dc/terms/",
+		"foaf": "http://xmlns.com/foaf/0.1/",
+		"geo": "http://www.geonames.org/ontology#",
+		"oa": "http://www.w3.org/ns/oa#",
+		"schema": "http://schema.org/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"fabio": "https://purl.org/spar/fabio#",
+		"bf": "http://www.openlinksw.com/schemas/bif#",
+		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
+		"org": "http://www.w3.org/ns/org#"
+	},
+	"id": "undefined?note_annotation_20261206212337332",
+	"type": "oa:Annotation",
+	"dcterms:created": "2026-12-06T12:23:37.332Z",
+	"dcterms:modified": "2026-12-06T12:23:37.332Z",
+	"dcterms:creator": {
+		"@id": "https://github.com/leesoheun2-creator",
+		"@type": [
+			"cwrc:NaturalPerson",
+			"schema:Person"
+		],
+		"cwrc:hasName": "이 소흔"
+	},
+	"oa:motivatedBy": "oa:describing",
+	"oa:hasTarget": {
+		"@id": "undefined?note_annotation_20261206212337332#Target",
+		"@type": "oa:SpecificResource",
+		"oa:hasSource": {
+			"@type": "dctypes:Text",
+			"dc:format": "text/xml"
+		},
+		"oa:renderedVia": {
+			"@id": "https://leaf-writer.leaf-vre.org",
+			"@type": "as:Application",
+			"rdfs:label": "LEAF-Writer",
+			"schema:softwareVersion": "4.3.2"
+		},
+		"oa:hasSelector": {
+			"@id": "undefined?note_annotation_20261206212337332#Selector",
+			"@type": "oa:XPathSelector",
+			"rdf:value": "TEI/text/body/div/p[14]/note"
+		}
+	},
+	"oa:hasBody": {
+		"@type": "cwrc:NoteScholarly",
+		"dc:format": "text/plain",
+		"rdf:value": "'훈이 어머니'의 소나무 도마 같은 묵직하고 곧은 성격을 간접적으로 나타냄."
+	},
+	"as:generator": {
+		"@id": "https://leaf-writer.leaf-vre.org",
+		"@type": "as:Application",
+		"rdfs:label": "LEAF-Writer",
+		"schema:url": "https://leaf-writer.lincsproject.ca/",
+		"schema:softwareVersion": "4.3.2"
+	}
+}]]>
+        </rdf:Description>
+      
+        <rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/">
+          <![CDATA[{
+	"@context": {
+		"dcterms:created": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:created"
+		},
+		"dcterms:issued": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:issued"
+		},
+		"oa:motivatedBy": {
+			"@type": "oa:Motivation"
+		},
+		"@language": "en",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"as": "http://www.w3.org/ns/activitystreams#",
+		"cwrc": "http://sparql.cwrc.ca/ontologies/cwrc#",
+		"dc": "http://purl.org/dc/elements/1.1/",
+		"dcterms": "http://purl.org/dc/terms/",
+		"foaf": "http://xmlns.com/foaf/0.1/",
+		"geo": "http://www.geonames.org/ontology#",
+		"oa": "http://www.w3.org/ns/oa#",
+		"schema": "http://schema.org/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"fabio": "https://purl.org/spar/fabio#",
+		"bf": "http://www.openlinksw.com/schemas/bif#",
+		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
+		"org": "http://www.w3.org/ns/org#"
+	},
+	"id": "undefined?note_annotation_20261206212527947",
+	"type": "oa:Annotation",
+	"dcterms:created": "2026-12-06T12:25:27.947Z",
+	"dcterms:modified": "2026-12-06T12:25:27.947Z",
+	"dcterms:creator": {
+		"@id": "https://github.com/leesoheun2-creator",
+		"@type": [
+			"cwrc:NaturalPerson",
+			"schema:Person"
+		],
+		"cwrc:hasName": "이 소흔"
+	},
+	"oa:motivatedBy": "oa:describing",
+	"oa:hasTarget": {
+		"@id": "undefined?note_annotation_20261206212527947#Target",
+		"@type": "oa:SpecificResource",
+		"oa:hasSource": {
+			"@type": "dctypes:Text",
+			"dc:format": "text/xml"
+		},
+		"oa:renderedVia": {
+			"@id": "https://leaf-writer.leaf-vre.org",
+			"@type": "as:Application",
+			"rdfs:label": "LEAF-Writer",
+			"schema:softwareVersion": "4.3.2"
+		},
+		"oa:hasSelector": {
+			"@id": "undefined?note_annotation_20261206212527947#Selector",
+			"@type": "oa:XPathSelector",
+			"rdf:value": "TEI/text/body/div/p[16]/note"
+		}
+	},
+	"oa:hasBody": {
+		"@type": "cwrc:NoteScholarly",
+		"dc:format": "text/plain",
+		"rdf:value": "중매쟁이는 ~ 작은 집에 퍼졌다. : 훈이네 집이 살림을 잘 꾸리고 있다는 판단의 근거가 된 경험들을 나열하고 있음."
+	},
+	"as:generator": {
+		"@id": "https://leaf-writer.leaf-vre.org",
+		"@type": "as:Application",
+		"rdfs:label": "LEAF-Writer",
+		"schema:url": "https://leaf-writer.lincsproject.ca/",
+		"schema:softwareVersion": "4.3.2"
+	}
+}]]>
+        </rdf:Description>
+      
+        <rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/">
+          <![CDATA[{
+	"@context": {
+		"dcterms:created": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:created"
+		},
+		"dcterms:issued": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:issued"
+		},
+		"oa:motivatedBy": {
+			"@type": "oa:Motivation"
+		},
+		"@language": "en",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"as": "http://www.w3.org/ns/activitystreams#",
+		"cwrc": "http://sparql.cwrc.ca/ontologies/cwrc#",
+		"dc": "http://purl.org/dc/elements/1.1/",
+		"dcterms": "http://purl.org/dc/terms/",
+		"foaf": "http://xmlns.com/foaf/0.1/",
+		"geo": "http://www.geonames.org/ontology#",
+		"oa": "http://www.w3.org/ns/oa#",
+		"schema": "http://schema.org/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"fabio": "https://purl.org/spar/fabio#",
+		"bf": "http://www.openlinksw.com/schemas/bif#",
+		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
+		"org": "http://www.w3.org/ns/org#"
+	},
+	"id": "undefined?organization_annotation_20261206213059228",
+	"type": "oa:Annotation",
+	"dcterms:created": "2026-12-06T12:30:59.228Z",
+	"dcterms:modified": "2026-12-06T12:30:59.228Z",
+	"dcterms:creator": {
+		"@id": "https://github.com/leesoheun2-creator",
+		"@type": [
+			"cwrc:NaturalPerson",
+			"schema:Person"
+		],
+		"cwrc:hasName": "이 소흔"
+	},
+	"oa:motivatedBy": "oa:identifying",
+	"oa:hasTarget": {
+		"@id": "undefined?organization_annotation_20261206213059228#Target",
+		"@type": "oa:SpecificResource",
+		"oa:hasSource": {
+			"@type": "dctypes:Text",
+			"dc:format": "text/xml"
+		},
+		"oa:renderedVia": {
+			"@id": "https://leaf-writer.leaf-vre.org",
+			"@type": "as:Application",
+			"rdfs:label": "LEAF-Writer",
+			"schema:softwareVersion": "4.3.2"
+		},
+		"oa:hasSelector": {
+			"@id": "undefined?organization_annotation_20261206213059228#Selector",
+			"@type": "oa:XPathSelector",
+			"rdf:value": "TEI/text/body/div/p[18]/orgName"
+		}
+	},
+	"oa:hasBody": {
+		"@type": "org:Organization",
+		"@id": "http://www.wikidata.org/entity/Q106234557",
+		"dc:format": "text/plain"
+	},
+	"as:generator": {
+		"@id": "https://leaf-writer.leaf-vre.org",
+		"@type": "as:Application",
+		"rdfs:label": "LEAF-Writer",
+		"schema:url": "https://leaf-writer.lincsproject.ca/",
+		"schema:softwareVersion": "4.3.2"
+	}
+}]]>
+        </rdf:Description>
+      
+        <rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/">
+          <![CDATA[{
+	"@context": {
+		"dcterms:created": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:created"
+		},
+		"dcterms:issued": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:issued"
+		},
+		"oa:motivatedBy": {
+			"@type": "oa:Motivation"
+		},
+		"@language": "en",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"as": "http://www.w3.org/ns/activitystreams#",
+		"cwrc": "http://sparql.cwrc.ca/ontologies/cwrc#",
+		"dc": "http://purl.org/dc/elements/1.1/",
+		"dcterms": "http://purl.org/dc/terms/",
+		"foaf": "http://xmlns.com/foaf/0.1/",
+		"geo": "http://www.geonames.org/ontology#",
+		"oa": "http://www.w3.org/ns/oa#",
+		"schema": "http://schema.org/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"fabio": "https://purl.org/spar/fabio#",
+		"bf": "http://www.openlinksw.com/schemas/bif#",
+		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
+		"org": "http://www.w3.org/ns/org#"
+	},
+	"id": "undefined?link_annotation_20261206213141975",
+	"type": "oa:Annotation",
+	"dcterms:created": "2026-12-06T12:31:41.975Z",
+	"dcterms:modified": "2026-12-06T12:31:41.975Z",
+	"dcterms:creator": {
+		"@id": "https://github.com/leesoheun2-creator",
+		"@type": [
+			"cwrc:NaturalPerson",
+			"schema:Person"
+		],
+		"cwrc:hasName": "이 소흔"
+	},
+	"oa:motivatedBy": "oa:linking",
+	"oa:hasTarget": {
+		"@id": "undefined?link_annotation_20261206213141975#Target",
+		"@type": "oa:SpecificResource",
+		"oa:hasSource": {
+			"@type": "dctypes:Text",
+			"dc:format": "text/xml"
+		},
+		"oa:renderedVia": {
+			"@id": "https://leaf-writer.leaf-vre.org",
+			"@type": "as:Application",
+			"rdfs:label": "LEAF-Writer",
+			"schema:softwareVersion": "4.3.2"
+		},
+		"oa:hasSelector": {
+			"@id": "undefined?link_annotation_20261206213141975#Selector",
+			"@type": "oa:XPathSelector",
+			"rdf:value": "TEI/text/body/div/p[18]/rs[5]/ref"
+		}
+	},
+	"oa:hasBody": {
+		"@id": "https://ko.wikipedia.org/wiki/조선 토지 조사 사업",
+		"@type": "cnt:ContentAsText"
+	},
+	"as:generator": {
+		"@id": "https://leaf-writer.leaf-vre.org",
+		"@type": "as:Application",
+		"rdfs:label": "LEAF-Writer",
+		"schema:url": "https://leaf-writer.lincsproject.ca/",
+		"schema:softwareVersion": "4.3.2"
+	}
+}]]>
+        </rdf:Description>
+      
+        <rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/">
+          <![CDATA[{
+	"@context": {
+		"dcterms:created": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:created"
+		},
+		"dcterms:issued": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:issued"
+		},
+		"oa:motivatedBy": {
+			"@type": "oa:Motivation"
+		},
+		"@language": "en",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"as": "http://www.w3.org/ns/activitystreams#",
+		"cwrc": "http://sparql.cwrc.ca/ontologies/cwrc#",
+		"dc": "http://purl.org/dc/elements/1.1/",
+		"dcterms": "http://purl.org/dc/terms/",
+		"foaf": "http://xmlns.com/foaf/0.1/",
+		"geo": "http://www.geonames.org/ontology#",
+		"oa": "http://www.w3.org/ns/oa#",
+		"schema": "http://schema.org/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"fabio": "https://purl.org/spar/fabio#",
+		"bf": "http://www.openlinksw.com/schemas/bif#",
+		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
+		"org": "http://www.w3.org/ns/org#"
+	},
+	"id": "undefined?note_annotation_20261206213348916",
+	"type": "oa:Annotation",
+	"dcterms:created": "2026-12-06T12:33:48.916Z",
+	"dcterms:modified": "2026-12-06T12:33:48.916Z",
+	"dcterms:creator": {
+		"@id": "https://github.com/leesoheun2-creator",
+		"@type": [
+			"cwrc:NaturalPerson",
+			"schema:Person"
+		],
+		"cwrc:hasName": "이 소흔"
+	},
+	"oa:motivatedBy": "oa:describing",
+	"oa:hasTarget": {
+		"@id": "undefined?note_annotation_20261206213348916#Target",
+		"@type": "oa:SpecificResource",
+		"oa:hasSource": {
+			"@type": "dctypes:Text",
+			"dc:format": "text/xml"
+		},
+		"oa:renderedVia": {
+			"@id": "https://leaf-writer.leaf-vre.org",
+			"@type": "as:Application",
+			"rdfs:label": "LEAF-Writer",
+			"schema:softwareVersion": "4.3.2"
+		},
+		"oa:hasSelector": {
+			"@id": "undefined?note_annotation_20261206213348916#Selector",
+			"@type": "oa:XPathSelector",
+			"rdf:value": "TEI/text/body/div/p[18]/note"
+		}
+	},
+	"oa:hasBody": {
+		"@type": "cwrc:NoteScholarly",
+		"dc:format": "text/plain",
+		"rdf:value": "일본은 1910년대부터 토지 조사 사업을 시작하여 총독부에 토지조사국을 편성하고, 불합리한 방법으로 토지를 수탈하였음. 양진의 아버지도 이 과정에서 땅을 잃고 구걸하는 처지에 이르렀음을 의미함."
+	},
+	"as:generator": {
+		"@id": "https://leaf-writer.leaf-vre.org",
+		"@type": "as:Application",
+		"rdfs:label": "LEAF-Writer",
+		"schema:url": "https://leaf-writer.lincsproject.ca/",
+		"schema:softwareVersion": "4.3.2"
+	}
+}]]>
+        </rdf:Description>
+      
+        <rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/">
+          <![CDATA[{
+	"@context": {
+		"dcterms:created": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:created"
+		},
+		"dcterms:issued": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:issued"
+		},
+		"oa:motivatedBy": {
+			"@type": "oa:Motivation"
+		},
+		"@language": "en",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"as": "http://www.w3.org/ns/activitystreams#",
+		"cwrc": "http://sparql.cwrc.ca/ontologies/cwrc#",
+		"dc": "http://purl.org/dc/elements/1.1/",
+		"dcterms": "http://purl.org/dc/terms/",
+		"foaf": "http://xmlns.com/foaf/0.1/",
+		"geo": "http://www.geonames.org/ontology#",
+		"oa": "http://www.w3.org/ns/oa#",
+		"schema": "http://schema.org/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"fabio": "https://purl.org/spar/fabio#",
+		"bf": "http://www.openlinksw.com/schemas/bif#",
+		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
+		"org": "http://www.w3.org/ns/org#"
+	},
+	"id": "undefined?note_annotation_20261206213457999",
+	"type": "oa:Annotation",
+	"dcterms:created": "2026-12-06T12:34:57.999Z",
+	"dcterms:modified": "2026-12-06T12:34:57.999Z",
+	"dcterms:creator": {
+		"@id": "https://github.com/leesoheun2-creator",
+		"@type": [
+			"cwrc:NaturalPerson",
+			"schema:Person"
+		],
+		"cwrc:hasName": "이 소흔"
+	},
+	"oa:motivatedBy": "oa:describing",
+	"oa:hasTarget": {
+		"@id": "undefined?note_annotation_20261206213457999#Target",
+		"@type": "oa:SpecificResource",
+		"oa:hasSource": {
+			"@type": "dctypes:Text",
+			"dc:format": "text/xml"
+		},
+		"oa:renderedVia": {
+			"@id": "https://leaf-writer.leaf-vre.org",
+			"@type": "as:Application",
+			"rdfs:label": "LEAF-Writer",
+			"schema:softwareVersion": "4.3.2"
+		},
+		"oa:hasSelector": {
+			"@id": "undefined?note_annotation_20261206213457999#Selector",
+			"@type": "oa:XPathSelector",
+			"rdf:value": "TEI/text/body/div/p[18]/note[2]"
+		}
+	},
+	"oa:hasBody": {
+		"@type": "cwrc:NoteScholarly",
+		"dc:format": "text/plain",
+		"rdf:value": "양진을 빨리 혼인시키고자 한 것이 빈곤을 완화시키고자 한 것이었음을 보여줌."
+	},
+	"as:generator": {
+		"@id": "https://leaf-writer.leaf-vre.org",
+		"@type": "as:Application",
+		"rdfs:label": "LEAF-Writer",
+		"schema:url": "https://leaf-writer.lincsproject.ca/",
+		"schema:softwareVersion": "4.3.2"
+	}
+}]]>
+        </rdf:Description>
       </rdf:RDF></xenoData></teiHeader><text><body><div type="장" n="1">
 <head>1</head>
 <head>부산, 영도</head>
@@ -1111,17 +1733,17 @@
 <p><rs type="person" key="훈이 아버지">아버지</rs>가 끝까지 고집해 <persName>훈</persName>이는 <rs type="place" key="영도">마을</rs>의 학교 선생에게 조선어와 일본어를 배웠다. 하숙집 장부를 기록하고 장에서 속지 않을 만큼 셈을 할 줄 알아야 한다는 이유였다. <persName>훈</persName>이가 글을 익히고 셈을 할 수 있게 되자 <rs type="person" key="훈이 부모">부부</rs>는 <persName>훈</persName>이를 학교에 보내지 않았다. 다 자란 <persName>훈</persName>이는 제 나이보다 두 배는 많고 두 다리가 멀쩡한 힘센 장정 못지않게 일을 잘했다. 다만 손재주가 좋고 무거운 짐을 나를 수 있어도, 빠르게 뛰거나 걷지는 못했다. <persName>훈</persName>이네 부자는 술을 입에도 대지 않는 사람들로 <rs type="place" key="영도">마을</rs>에서 유명했다. <rs type="person" key="훈이 아버지">어부</rs>와 <rs type="person" key="훈이 어머니">아내</rs>는 온전치 않은 몸으로 살아남은 <rs type="person" key="훈이">아들</rs>을 영리하고 부지런한 사람으로 키웠다. <rs type="person" key="훈이 부모">본인들</rs>이 죽고 나면 <rs type="person" key="훈이">아들</rs>을 돌봐줄 사람이 없어서였다.</p>
 <p><rs type="person" key="훈이 아버지">남편</rs>과 <rs type="person" key="훈이 어머니">아내</rs>가 단 하나의 심장을 가질 수 있다면, <persName>훈</persName>이는 바로 그 끊임없이 박동하는 심장이었다. <rs type="person" key="훈이 부모">두 사람</rs>은 다른 자식들을 다 잃었다. 막내는 홍역으로 죽었고 반편이 같던 둘째는 소에 받쳐 허망하게 죽었다. <rs type="person" key="훈이 부모">노부부</rs>는 학교와 장에 갈 때 말고는 늘 어린 <persName>훈</persName>이를 <rs type="place" key="훈이네 집">집</rs> 근처에만 두었고, <persName>훈</persName>이는 마침내 청년이 돼서도 <rs type="person" key="훈이 부모">부모</rs> 일을 거들며 <rs type="place" key="훈이네 집">집</rs>에 머물러야 했다. <rs type="person" key="훈이 부모">부부</rs>는 <rs type="person" key="훈이">아들</rs>을 실망시키려니 가슴이 미어졌지만, <rs type="person" key="훈이">아들</rs>을 사랑했기에 맹목적으로 애지중지하지는 않았다. <rs key="둘째, 셋째 자녀" type="person">죽은 자식<note type="scholarNote">홍역으로 죽은 막내와 소에 받쳐 죽은 둘째를 의미한다. </note></rs>보다 <rs key="훈이" type="person">응석받이 자식</rs>이 가족들을 힘들게 한다는 사실을 알아서 오냐오냐하며 키우지 않았다.</p>
 <p><rs type="place" key="조선">이 땅</rs>에 사는 다른 이들은 이렇게 <rs type="person" key="훈이 부모">분별 있는 부모</rs>를 둘 정도로 운이 좋지는 않았다. 적에게 약탈당하거나 큰 재해를 입은 나라에서 늘 그렇듯이 노인이나 과부, 고아 같은 약자는 식민지가 된 <rs type="place" key="조선">반도</rs>에서 더없이 절박한 형편이었다. 한 명이라도 더 먹일 수 있다면, 보리밥 한 그릇에 하루 종일 일하겠다고 나서는 사람들 천지였다.<note type="researchNote">[추가] 식민지의 '빈곤'을 상징하는 대목이므로 key를 추가함.</note><seg ana="https://ko.wikipedia.org/wiki/빈곤" type="keyword"><term>가난</term></seg></p>
-<p><date when="1911">1911년</date> 봄, <persName>훈</persName>이가 스물여덟 살이 되었을 때 <rs type="person" key="중매쟁이">볼이 불그레한 중매쟁이</rs>가 <rs type="person" key="훈이 어머니"><persName>훈</persName>이 어머니</rs>를 찾아왔다.</p>
+<p><date when="1911">1911년</date> 봄, <persName>훈</persName>이가 스물여덟 살이 되었을 때 <rs type="person" key="중매쟁이">볼이 불그레한 <ref target="https://ko.wikipedia.org/wiki/중매">중매</ref>쟁이</rs>가 <rs type="person" key="훈이 어머니"><persName>훈</persName>이 어머니</rs>를 찾아왔다.</p>
 <p><rs type="person" key="훈이 어머니"><persName>훈</persName>이 어머니</rs>는 <rs type="person" key="중매쟁이">중매쟁이</rs>를 부엌으로 데려갔다. 하숙인들이 앞방에서 자고 있어서 소리 죽여 말해야 했다. 늦은 아침 녘, 밤 늦게까지 고기잡이를 하고 돌아온 하숙인들이 뒤늦게 따뜻한 저녁밥을 먹고 씻은 뒤에 잠자리에 든 참이었다. <rs type="person" key="훈이 어머니"><persName>훈</persName>이 어머니</rs>는 <rs type="person" key="중매쟁이">중매쟁이</rs>에게 시원한 보리차 한 사발을 따라주고 나서 하던 일을 계속했다.</p>
 <p><rs type="person" key="훈이 어머니"><persName>훈</persName>이 어머니</rs>는 <rs type="person" key="중매쟁이">중매쟁이</rs>가 무슨 일로 왔는지 짐작했지만 어떤 말을 해야 할지 알 수 없었다. <persName>훈</persName>이가 색시를 맞고 싶다는 뜻을 <rs type="person" key="훈이 부모">부모</rs>에게 비친 적은 한 번도 없었다. 괜찮은 집안에서 다리를 저는 언청이와 딸을 혼인시킨다는 것은 <ref target="https://ko.wiktionary.org/wiki/어불성설">어불성설</ref>이었다. 자식도 기형아로 태어날 것이 뻔했기 때문이다. <rs type="person" key="훈이 어머니"><persName>훈</persName>이 어머니</rs>는 여자와 이야기를 나누는 <rs type="person" key="훈이">아들</rs>을 본 적이 없었다. <rs type="place" key="영도">마을</rs> 처녀들 대부분이 <persName>훈</persName>이를 피했고, <persName>훈</persName>이도 가질 수 없는 것을 원해서는 안 된다는 것을 잘 알고 있었다. 가난한 사람들은 누구나 그렇게 주어진 삶을 받아들이며, 참고 견뎠다.</p>
-<p><rs type="person" key="중매쟁이">중매쟁이</rs>의 우스꽝스럽고 작은 얼굴은 불그레하게 부어 있었다. 감정이 담기지 않은 검은 눈이 재빠르게 움직였다. <rs type="person" key="중매쟁이">중매쟁이</rs>는 듣기 좋은 말만 하려고 조심했다. 목이 마른 양 입술을 핥았다. <rs type="person" key="훈이 어머니"><persName>훈</persName>이 어머니</rs>는 <rs type="person" key="중매쟁이">이 여자</rs>가 <rs type="person" key="훈이 어머니">자신</rs>과 <rs type="place" key="훈이네 집">집</rs> 구석구석을 자세히 살펴보고 까다로운 눈으로 부엌 크기를 가늠하고 있음을 눈치챘다.</p>
+<p><rs type="person" key="중매쟁이">중매쟁이</rs>의 우스꽝스럽고 작은 얼굴은 불그레하게 부어 있었다. 감정이 담기지 않은 검은 눈이 재빠르게 움직였다. <rs type="person" key="중매쟁이">중매쟁이</rs>는 듣기 좋은 말만 하려고 조심했다. 목이 마른 양 입술을 핥았다. <rs type="person" key="훈이 어머니"><persName>훈</persName>이 어머니</rs>는 <rs type="person" key="중매쟁이">이 여자</rs>가 <rs type="person" key="훈이 어머니">자신</rs>과 <rs type="place" key="훈이네 집">집</rs> 구석구석을 자세히 살펴보고 까다로운 눈으로 부엌 크기를 가늠하고 있음을 눈치챘다.<note type="scholarNote">조선 시대에는 중매 시 개인과 개인 사이의 관계 뿐 아니라 집안과 집안의 수준을 가늠해 보는 것이 흔했음. 중매쟁이의 행동도 훈이네 집의 경제적 수준을 파악하기 위함으로 추정됨.</note></p>
 <p>그렇지만 <rs type="person" key="중매쟁이">중매쟁이</rs>는 <rs type="person" key="훈이 어머니"><persName>훈</persName>이 어머니</rs>의 속내를 헤아리기 꽤 어려울 터였다. <rs type="person" key="훈이 어머니"><persName>훈</persName>이 어머니</rs>는 아침에 일어나서 밤에 잠들 때까지 일하며 그날그날 필요한 일을 해내는 <rs type="person" key="훈이 어머니">조용한 여인</rs>이었다. 쓸데없는 수다를 떨 만한 여유도 없어서 장에도 잘 가지 않았다. 대신에 <persName>훈</persName>이를 보냈다. <rs type="person" key="중매쟁이">중매쟁이</rs>가 말하는 동안 <rs type="person" key="훈이 어머니"><persName>훈</persName>이 어머니</rs>의 입은 굳게 다물어져 있었다. 무를 썩둑썩둑 썰고 있는데도 움직임이 없는 묵직한 소나무 도마 같았다.</p>
 <p><rs type="person" key="중매쟁이">중매쟁이</rs>가 먼저 운을 뗐다. <persName>훈</persName>이가 다리에 약간 문제가 있고 입술이 갈라졌어도 그만하면 썩 괜찮은 <rs type="person" key="훈이">아들</rs>이다, 공부도 했고 황소 두 마리 몫을 할 만큼 힘도 세다, 그렇게 <rs type="person" key="훈이">훌륭한 아들</rs>을 뒀으니 <rs type="person" key="훈이 어머니">댁</rs>은 참 복도 많다고 말했다. 그러다가 <rs type="person" key="중매쟁이">중매쟁이</rs>는 자기 자식들 흉을 보았다. 아들들 중 누구 하나 책을 열심히 들여다보지 않고 장사에 발 벗고 나서지도 않지만, 뭐 그렇게 형편없지는 않다고 했다. 딸은 너무 일찍 혼인했고, 심지어 멀리 떨어져 산다고 했다. <rs type="person" key="중매쟁이">중매쟁이</rs>가 생각하기에 자식들이 다 혼인은 잘했는데 아들들이 게으른 게 문제였다. <persName>훈</persName>이와 영 딴판이었다. <rs type="person" key="중매쟁이">중매쟁이</rs>는 말을 마치고 나서 여전히 표정이 없는 <rs type="person" key="훈이 어머니">구릿빛 피부의 여인</rs>을 물끄러미 바라보며 혹시 관심 있는 기색이 있는지 살폈다.</p>
-<p><rs type="person" key="훈이 어머니"><persName>훈</persName>이 어머니</rs>는 계속 고개를 숙인 채 날카로운 칼을 노련하게 다뤘다. 네모나게 썬 무 조각들이 하나같이 반듯했다. 하얀 무 조각들이 도마에 수북이 쌓이면 단번에 쓱 쓸어 함지박에 담았다. 티를 내지는 않았지만 <rs type="person" key="훈이 어머니"><persName>훈</persName>이 어머니</rs>는 <rs type="person" key="중매쟁이">중매쟁이</rs>의 말에 대단히 열중하고 있었고, 너무 긴장해서 몸이 떨리지 않을까 걱정될 지경이었다.</p>
+<p><rs type="person" key="훈이 어머니"><persName>훈</persName>이 어머니</rs>는 계속 고개를 숙인 채 날카로운 칼을 노련하게 다뤘다. 네모나게 썬 무 조각들이 하나같이 반듯했다. 하얀 무 조각들이 도마에 수북이 쌓이면 단번에 쓱 쓸어 함지박에 담았다.<note type="scholarNote">'훈이 어머니'의 소나무 도마 같은 묵직하고 곧은 성격을 간접적으로 나타냄.</note> 티를 내지는 않았지만 <rs type="person" key="훈이 어머니"><persName>훈</persName>이 어머니</rs>는 <rs type="person" key="중매쟁이">중매쟁이</rs>의 말에 대단히 열중하고 있었고, 너무 긴장해서 몸이 떨리지 않을까 걱정될 지경이었다.</p>
 <p><rs type="person" key="중매쟁이">중매쟁이</rs>는 <rs type="place" key="훈이네 집">집</rs>에 들어서기 전에 <rs type="place" key="훈이네 집">집</rs> 주변을 쭉 돌아보면서 가정 형편을 헤아렸다. 살림이 제법 괜찮다고 <rs type="place" key="영도">동네</rs>에 소문이 자자하더니 어느 모로 보나 맞는 말이었다. 텃밭에 심은 총각무들이 이른 봄비에 굵직하고 묵직하게 자라 진한 고동빛 흙에서 쑥쑥 뽑아도 될 성싶었다. 기다란 빨랫줄에 가지런히 걸린 대구와 오징어가 하늘하늘한 봄볕에 바싹 말라 있었다. <placeName>영도</placeName>에서 나는 돌에 회반죽을 발라 변소 옆에 지은 깔끔한 우리 안에 흑돼지 세 마리가 있었다. 뒷마당에 돌아다니는 암탉과 수탉을 세어보니 일곱 마리나 됐다. <rs type="place" key="훈이네 집">집</rs> 안에 들어가니 살림이 펴지고 있는 기미가 더욱 역력했다.</p>
-<p>부엌에는 튼튼한 선반 위에 밥그릇과 국그릇이 쌓여 있었고, 하얀 통마늘과 붉은 고추 타래가 나직한 서까래에 걸려 있었다. 구석에 놓인 커다란 소쿠리에는 갓 캔 감자들이 수북이 담겨 있었다. 새까만 가마솥에서 보리와 기장이 익어가는 훈훈한 냄새가 <rs type="place" key="훈이네 집">작은 집</rs>에 퍼졌다.</p>
+<p>부엌에는 튼튼한 선반 위에 밥그릇과 국그릇이 쌓여 있었고, 하얀 통마늘과 붉은 고추 타래가 나직한 서까래에 걸려 있었다. 구석에 놓인 커다란 소쿠리에는 갓 캔 감자들이 수북이 담겨 있었다. 새까만 가마솥에서 보리와 기장이 익어가는 훈훈한 냄새가 <rs type="place" key="훈이네 집">작은 집</rs>에 퍼졌다.<note type="scholarNote">중매쟁이는 ~ 작은 집에 퍼졌다. : 훈이네 집이 살림을 잘 꾸리고 있다는 판단의 근거가 된 경험들을 나열하고 있음.</note></p>
 <p><rs type="person" key="중매쟁이">중매쟁이</rs>는 갈수록 가난해지는 <rs type="place" key="조선">나라</rs>에서도 살림이 넉넉한 <rs type="place" key="훈이네 집">하숙집</rs>의 형편에 흡족했고, <persName>훈</persName>이도 <rs type="person" key="양진">건강한 색시</rs>를 맞을 수 있겠다고 확신했다. 그래서 제대로 일을 진척시켰다.</p>
-<p><rs type="person" key="양진">신붓감</rs>은 <rs type="place" key="영도">이 섬</rs> 반대편의 우거진 숲 너머에 살고 있었다. <rs type="person" key="양진">여자아이</rs>의 <rs type="person" key="양진 아버지">아버지</rs>는 소작농이었는데 <orgName>총독부</orgName>가 근래 벌인 <rs type="event" key="토지조사 사업">토지조사 사업</rs>으로 땅 주인이 땅을 빼앗기는 바람에 그나마 짓던 농사마저 짓지 못하게 된 많은 사람들 중 하나였다. <rs type="person" key="양진 아버지">이 홀아비</rs>는 하필 딸만 줄줄이 넷을 뒀고 아들이 없었다. 숲에서 뜯어 온 나물이나 내다 팔 수 없는 생선, 혹은 비슷한 처지인 가난한 이웃들에게 가끔 얻은 양식 말고는 끼니를 때울 것이 없었다. <rs type="person" key="양진 아버지">이 점잖은 아버지</rs>는 딸들의 신랑감을 찾아달라고 <rs type="person" key="중매쟁이">중매쟁이</rs>에게 간곡히 부탁했다. 남녀 가릴 것 없이 다 굶주리고 있는 마당이니 처녀들이 식량을 구걸하는 것보다는 아무하고나 혼인하는 것이 나았다. 게다가 순결한 몸은 비쌌다. <persName>훈</persName>이의 <rs type="person" key="양진">신붓감</rs>인 <persName>양진</persName>은 딸 넷 중 <rs type="person" key="양진">막내</rs>였다. <persName>양진</persName>은 너무 어려서 불평할 줄 몰랐고 제일 적게 먹기 때문에 떠넘기기가 가장 쉬웠다.</p>
+<p><rs type="person" key="양진">신붓감</rs>은 <rs type="place" key="영도">이 섬</rs> 반대편의 우거진 숲 너머에 살고 있었다. <rs type="person" key="양진">여자아이</rs>의 <rs type="person" key="양진 아버지">아버지</rs>는 소작농이었는데 <orgName key="Government-General of Korea" ref="http://www.wikidata.org/entity/Q106234557">총독부</orgName>가 근래 벌인 <rs type="event" key="토지조사 사업"><ref target="https://ko.wikipedia.org/wiki/조선 토지 조사 사업">토지조사 사업</ref></rs>으로 땅 주인이 땅을 빼앗기는 바람에 그나마 짓던 농사마저 짓지 못하게 된 많은 사람들 중 하나였다. <rs type="person" key="양진 아버지">이 홀아비</rs>는 하필 딸만 줄줄이 넷을 뒀고 아들이 없었다. 숲에서 뜯어 온 나물이나 내다 팔 수 없는 생선, 혹은 비슷한 처지인 가난한 이웃들에게 가끔 얻은 양식 말고는 끼니를 때울 것이 없었다.<note type="scholarNote">일본은 1910년대부터 토지 조사 사업을 시작하여 총독부에 토지조사국을 편성하고, 불합리한 방법으로 토지를 수탈하였음. 양진의 아버지도 이 과정에서 땅을 잃고 구걸하는 처지에 이르렀음을 의미함.</note> <rs type="person" key="양진 아버지">이 점잖은 아버지</rs>는 딸들의 신랑감을 찾아달라고 <rs type="person" key="중매쟁이">중매쟁이</rs>에게 간곡히 부탁했다. 남녀 가릴 것 없이 다 굶주리고 있는 마당이니 처녀들이 식량을 구걸하는 것보다는 아무하고나 혼인하는 것이 나았다. 게다가 순결한 몸은 비쌌다. <persName>훈</persName>이의 <rs type="person" key="양진">신붓감</rs>인 <persName>양진</persName>은 딸 넷 중 <rs type="person" key="양진">막내</rs>였다. <persName>양진</persName>은 너무 어려서 불평할 줄 몰랐고 제일 적게 먹기 때문에 떠넘기기가 가장 쉬웠다.<note type="scholarNote">양진을 빨리 혼인시키고자 한 것이 빈곤을 완화시키고자 한 것이었음을 보여줌.</note></p>
 <p><rs type="person" key="중매쟁이">중매쟁이</rs>는 <persName>양진</persName>이 열다섯 살이고 갓 태어난 송아지처럼 순하고 여리다고 말했다. “당연히 지참금은 없심더. <persName>양진</persName>이 <rs type="person" key="양진 아버지">아버지</rs>도 많이 바라지는 못한다 아닙니꺼. 알 낳는 암탉 몇 마리하고, <persName>양진</persName>이네 언니들 줄 광목하고, 식구들 겨울나게 잡곡 예닐곱 자루만 주면 될 낍니더.” <rs type="person" key="중매쟁이">중매쟁이</rs>는 <rs type="place" key="양진네 집">신부 집</rs>에 보낼 예물을 줄줄이 말해도 언짢아하는 소리가 들리지 않자 점점 대담해졌다. “염소를 한 마리 줘도 괜찮지예. 아니면 쪼맨한 돼지도 좋고예. 그집 식구들이 원체 가진 게 없어서 <rs type="person" key="양진">신부</rs> 몸값이 많이 떨어졌다 아닙니꺼. 장신구까지 바라지는 않을 낍니더.” <rs type="person" key="중매쟁이">중매쟁이</rs>가 슬쩍 소리 내어 웃었다.</p>
 <p><rs type="person" key="훈이 어머니"><persName>훈</persName>이 어머니</rs>는 손목을 휙 젖혀 무에 굵은소금을 뿌렸다. <rs type="person" key="훈이 어머니"><persName>훈</persName>이 어머니</rs>가 얼마나 집중해서 <rs type="person" key="중매쟁이">중매쟁이</rs>가 원하는 바를 생각하고 있는지 <rs type="person" key="중매쟁이">중매쟁이</rs>는 짐작도 못 했다. <rs type="person" key="훈이 어머니"><persName>훈</persName>이 어머니</rs>는 <rs type="person" key="훈이">아들</rs>의 <rs type="person" key="양진">색시</rs>를 데려오는 데 드는 돈을 마련하기 위해서라면 무엇이라도 내다 팔고 싶은 심정이었다. 자기도 모르게 마음속에서 솟아나는 상상과 기대에 놀라면서도, <rs type="person" key="훈이 어머니"><persName>훈</persName>이 어머니</rs>는 여전히 침착한 표정을 한 채 속내를 드러내지 않았다. 그렇지만 <rs type="person" key="중매쟁이">중매쟁이</rs>도 바보가 아니었다.</p>
 <p>“<rs type="person" key="훈이 어머니">지</rs>는 언제고 손자만 볼 수 있다면 뭐든 다 줄 낍니더.” <rs type="person" key="중매쟁이">중매쟁이</rs>가 <rs type="person" key="훈이 어머니">하숙집 주인</rs>의 주름지고 햇볕에 탄 구릿빛 얼굴을 유심히 들여다보면서 마지막 패를 내놓았다. “손녀는 있는데 손자가 없십니더. 그리고 가시나들은 너무 울어싼다 아닙니꺼.”</p>
