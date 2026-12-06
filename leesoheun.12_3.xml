@@ -2810,6 +2810,162 @@
 	}
 }]]>
         </rdf:Description>
+      
+        <rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/">
+          <![CDATA[{
+	"@context": {
+		"dcterms:created": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:created"
+		},
+		"dcterms:issued": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:issued"
+		},
+		"oa:motivatedBy": {
+			"@type": "oa:Motivation"
+		},
+		"@language": "en",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"as": "http://www.w3.org/ns/activitystreams#",
+		"cwrc": "http://sparql.cwrc.ca/ontologies/cwrc#",
+		"dc": "http://purl.org/dc/elements/1.1/",
+		"dcterms": "http://purl.org/dc/terms/",
+		"foaf": "http://xmlns.com/foaf/0.1/",
+		"geo": "http://www.geonames.org/ontology#",
+		"oa": "http://www.w3.org/ns/oa#",
+		"schema": "http://schema.org/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"fabio": "https://purl.org/spar/fabio#",
+		"bf": "http://www.openlinksw.com/schemas/bif#",
+		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
+		"org": "http://www.w3.org/ns/org#"
+	},
+	"id": "undefined?note_annotation_20261206220119645",
+	"type": "oa:Annotation",
+	"dcterms:created": "2026-12-06T13:01:19.645Z",
+	"dcterms:modified": "2026-12-06T13:01:19.645Z",
+	"dcterms:creator": {
+		"@id": "https://github.com/leesoheun2-creator",
+		"@type": [
+			"cwrc:NaturalPerson",
+			"schema:Person"
+		],
+		"cwrc:hasName": "이 소흔"
+	},
+	"oa:motivatedBy": "oa:describing",
+	"oa:hasTarget": {
+		"@id": "undefined?note_annotation_20261206220119645#Target",
+		"@type": "oa:SpecificResource",
+		"oa:hasSource": {
+			"@type": "dctypes:Text",
+			"dc:format": "text/xml"
+		},
+		"oa:renderedVia": {
+			"@id": "https://leaf-writer.leaf-vre.org",
+			"@type": "as:Application",
+			"rdfs:label": "LEAF-Writer",
+			"schema:softwareVersion": "4.3.2"
+		},
+		"oa:hasSelector": {
+			"@id": "undefined?note_annotation_20261206220119645#Selector",
+			"@type": "oa:XPathSelector",
+			"rdf:value": "TEI/text/body/div/p[22]/note"
+		}
+	},
+	"oa:hasBody": {
+		"@type": "cwrc:NoteInternal",
+		"dc:format": "text/plain",
+		"rdf:value": "[추가] 정초는 매년 음력 1월 1일을 의미함. 연도를 기입하지 않았을 때 date를 연결할 수 없어, rs를 사용하고 전거를 연결함."
+	},
+	"as:generator": {
+		"@id": "https://leaf-writer.leaf-vre.org",
+		"@type": "as:Application",
+		"rdfs:label": "LEAF-Writer",
+		"schema:url": "https://leaf-writer.lincsproject.ca/",
+		"schema:softwareVersion": "4.3.2"
+	}
+}]]>
+        </rdf:Description>
+      
+        <rdf:Description rdf:datatype="http://www.w3.org/TR/json-ld/">
+          <![CDATA[{
+	"@context": {
+		"dcterms:created": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:created"
+		},
+		"dcterms:issued": {
+			"@type": "xsd:dateTime",
+			"@id": "dcterms:issued"
+		},
+		"oa:motivatedBy": {
+			"@type": "oa:Motivation"
+		},
+		"@language": "en",
+		"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+		"as": "http://www.w3.org/ns/activitystreams#",
+		"cwrc": "http://sparql.cwrc.ca/ontologies/cwrc#",
+		"dc": "http://purl.org/dc/elements/1.1/",
+		"dcterms": "http://purl.org/dc/terms/",
+		"foaf": "http://xmlns.com/foaf/0.1/",
+		"geo": "http://www.geonames.org/ontology#",
+		"oa": "http://www.w3.org/ns/oa#",
+		"schema": "http://schema.org/",
+		"xsd": "http://www.w3.org/2001/XMLSchema#",
+		"fabio": "https://purl.org/spar/fabio#",
+		"bf": "http://www.openlinksw.com/schemas/bif#",
+		"cito": "https://sparontologies.github.io/cito/current/cito.html#",
+		"org": "http://www.w3.org/ns/org#"
+	},
+	"id": "undefined?thing_annotation_20261206220239114",
+	"type": "oa:Annotation",
+	"dcterms:created": "2026-12-06T13:02:39.114Z",
+	"dcterms:modified": "2026-12-06T13:02:39.114Z",
+	"dcterms:creator": {
+		"@id": "https://github.com/leesoheun2-creator",
+		"@type": [
+			"cwrc:NaturalPerson",
+			"schema:Person"
+		],
+		"cwrc:hasName": "이 소흔"
+	},
+	"oa:motivatedBy": "oa:identifying",
+	"oa:hasTarget": {
+		"@id": "undefined?thing_annotation_20261206220239114#Target",
+		"@type": "oa:SpecificResource",
+		"oa:hasSource": {
+			"@type": "dctypes:Text",
+			"dc:format": "text/xml"
+		},
+		"oa:renderedVia": {
+			"@id": "https://leaf-writer.leaf-vre.org",
+			"@type": "as:Application",
+			"rdfs:label": "LEAF-Writer",
+			"schema:softwareVersion": "4.3.2"
+		},
+		"oa:hasSelector": {
+			"@id": "undefined?thing_annotation_20261206220239114#Selector",
+			"@type": "oa:XPathSelector",
+			"rdf:value": "TEI/text/body/div/p[22]/rs[3]"
+		}
+	},
+	"oa:hasBody": {
+		"@type": "date",
+		"@id": "https://ko.wikipedia.org/wiki/정초",
+		"dc:format": "text/plain"
+	},
+	"as:generator": {
+		"@id": "https://leaf-writer.leaf-vre.org",
+		"@type": "as:Application",
+		"rdfs:label": "LEAF-Writer",
+		"schema:url": "https://leaf-writer.lincsproject.ca/",
+		"schema:softwareVersion": "4.3.2"
+	}
+}]]>
+        </rdf:Description>
       </rdf:RDF></xenoData></teiHeader><text><body><div type="장" n="1">
 <head>1</head>
 <head><placeName key="Busan" ref="http://www.wikidata.org/entity/Q16520">부산</placeName>, <placeName key="Yeongdo" ref="http://www.wikidata.org/entity/Q16179096">영도</placeName></head>
@@ -2834,7 +2990,7 @@
 <p><rs type="person" key="중매쟁이">중매쟁이</rs>는 <persName>양진</persName>이 열다섯 살이고 갓 태어난 송아지처럼 순하고 여리다고 말했다. “당연히 지참금은 없심더. <persName>양진</persName>이 <rs type="person" key="양진 아버지">아버지</rs>도 많이 바라지는 못한다 아닙니꺼. 알 낳는 암탉 몇 마리하고, <persName>양진</persName>이네 언니들 줄 광목하고, 식구들 겨울나게 잡곡 예닐곱 자루만 주면 될 낍니더.” <rs type="person" key="중매쟁이">중매쟁이</rs>는 <rs type="place" key="양진네 집">신부 집</rs>에 보낼 예물을 줄줄이 말해도 언짢아하는 소리가 들리지 않자 점점 대담해졌다. “염소를 한 마리 줘도 괜찮지예. 아니면 쪼맨한 돼지도 좋고예. 그집 식구들이 원체 가진 게 없어서 <rs type="person" key="양진">신부</rs> 몸값이 많이 떨어졌다 아닙니꺼. 장신구까지 바라지는 않을 낍니더.” <rs type="person" key="중매쟁이">중매쟁이</rs>가 슬쩍 소리 내어 웃었다.</p>
 <p><rs type="person" key="훈이 어머니"><persName>훈</persName>이 어머니</rs>는 손목을 휙 젖혀 무에 굵은소금을 뿌렸다. <rs type="person" key="훈이 어머니"><persName>훈</persName>이 어머니</rs>가 얼마나 집중해서 <rs type="person" key="중매쟁이">중매쟁이</rs>가 원하는 바를 생각하고 있는지 <rs type="person" key="중매쟁이">중매쟁이</rs>는 짐작도 못 했다. <rs type="person" key="훈이 어머니"><persName>훈</persName>이 어머니</rs>는 <rs type="person" key="훈이">아들</rs>의 <rs type="person" key="양진">색시</rs>를 데려오는 데 드는 돈을 마련하기 위해서라면 무엇이라도 내다 팔고 싶은 심정이었다. 자기도 모르게 마음속에서 솟아나는 상상과 기대에 놀라면서도, <rs type="person" key="훈이 어머니"><persName>훈</persName>이 어머니</rs>는 여전히 침착한 표정을 한 채 속내를 드러내지 않았다. 그렇지만 <rs type="person" key="중매쟁이">중매쟁이</rs>도 바보가 아니었다.</p>
 <p>“<rs key="중매쟁이" type="person">지<note type="researchNote">[수정] llm이 처음에 준 xml 판본에서는 '지'가 의미하는 바가 '훈이 어머니'라고 잘못 태깅되어 있었음. 중매쟁이가 한 말이므로 '지'를 중매쟁이를 의미하는 것으로 수정함.</note></rs>는 언제고 손자만 볼 수 있다면 뭐든 다 줄 낍니더.”<note type="scholarNote">중매를 받아들일 것을 설득하는 과정에서 자신의 이야기를 시작한 대목임.</note> <rs type="person" key="중매쟁이">중매쟁이</rs>가 <rs type="person" key="훈이 어머니">하숙집 주인</rs>의 주름지고 햇볕에 탄 구릿빛 얼굴을 유심히 들여다보면서 마지막 패를 내놓았다. “손녀는 있는데 손자가 없십니더. 그리고 가시나들은 너무 울어싼다 아닙니꺼.”<note type="scholarNote">손녀보다 손자를 원하는 이유.</note></p>
-<p><rs type="person" key="중매쟁이">중매쟁이</rs>가 말을 계속했다. “<rs type="person" key="중매쟁이">우리</rs> 큰애 어릴 때 품에 안았던 게 기억납니더. 얼마나 행복했는지 몰라예! 정초에 갓 찐 떡처럼 하였다 아닙니꺼. 따뜻한 반죽처럼 보드랍고 군침이 돌았어예. 한 입 깨물고 싶을 만치 이뻤지예. 이젠 덩치만 큰 멍청입니더.” 자랑을 늘어놓다 보니 민망해서 불평을 덧붙여야 할 것 같았다.</p>
+<p><rs type="person" key="중매쟁이">중매쟁이</rs>가 말을 계속했다. “<rs type="person" key="중매쟁이">우리</rs> 큰애 어릴 때 품에 안았던 게 기억납니더. 얼마나 행복했는지 몰라예! <rs key="매년 음력 1월 1일" ref="https://ko.wikipedia.org/wiki/정초" type="date">정초</rs><note type="researchNote">[추가] 정초는 매년 음력 1월 1일을 의미함. 연도를 기입하지 않았을 때 date를 연결할 수 없어, rs를 사용하고 전거를 연결함.</note>에 갓 찐 떡처럼 하였다 아닙니꺼. 따뜻한 반죽처럼 보드랍고 군침이 돌았어예. 한 입 깨물고 싶을 만치 이뻤지예. 이젠 덩치만 큰 멍청입니더.” 자랑을 늘어놓다 보니 민망해서 불평을 덧붙여야 할 것 같았다.</p>
 <p><rs type="person" key="훈이 어머니"><persName>훈</persName>이 어머니</rs>가 마침내 살포시 미소 지었다.<note type="scholarNote">중매쟁이의 말에 관심은 있었지만 별다른 행동을 취하지 않았으나, '훈이 어머니'가 처음으로 반응을 보인 대목.</note> 그 모습이 아주 생생하게 그려졌기 때문이다. <rs type="person" key="중매쟁이">중매쟁이</rs>가 오기 전에는 생각조차 할 수 없는 일이었지만, 나이 든 여인치고 손주를 품에 안고 싶은 마음이 간절하지 않은 사람이 있을까? <rs type="person" key="훈이 어머니"><persName>훈</persName>이 어머니</rs>는 마음을 가라앉히려고 이를 꽉 물고 함지박을 들었다. 소금이 골고루 배어들게 함지박을 흔들었다.</p>
 <p>“<rs type="person" key="양진">그 애</rs> 얼굴이 괜찮심더. 얽은 자국도 없고예. 예절 바르고 지 <rs type="person" key="양진 아버지">아버지</rs>랑 언니들 말도 잘 듣십니더. 그리 까맣지도 않고예. 몸이 좀 쪼맨해도 손하고 팔 힘이 셉니더.<note type="scholarNote">중매를 성사시키기 위해 양진의 장점을 나열하고 있음.</note> 살은 좀 붙어야 하지만서도 그 정도는 이해하실 낍니더. <rs key="양진의 가족" type="person">그 집 식구들<note type="researchNote">[추가] 양진의 가족을 의미하므로 rs를 추가함.</note></rs>이 그간에 팍팍하게 지내서예.” <rs type="person" key="중매쟁이">중매쟁이</rs>가 <rs type="place" key="훈이네 집">이 집</rs>에서는 <rs type="person" key="양진">그 여자아이</rs>가 먹고 싶은 만큼 먹을 수 있다는 듯 구석에 있는 감자 소쿠리를 보며 웃었다.</p>
 </div></body></text></TEI>
